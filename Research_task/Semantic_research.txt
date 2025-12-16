@@ -1,0 +1,22 @@
+SEMANTIC HTML RESEARCH
+======================
+
+1. Definition:
+Semantic HTML means using HTML tags that convey meaning about the content they hold. 
+Instead of generic <div> or <span>, semantic tags like <header>, <article>, and <footer> 
+describe the role of the content. This improves clarity for both developers and machines.
+
+2. Benefits Comparison:
+- SEO:
+  • Search engines better understand page structure.
+  • Improves ranking by highlighting important content.
+- Accessibility:
+  • Screen readers can navigate sections more easily.
+  • Provides meaningful context for assistive technologies.
+- Maintenance:
+  • Code is easier to read and update.
+  • Reduces confusion by using descriptive tags.
+
+3. Example Tags:
+- Structural: <header>, <main>, <section>, <article>, <footer>
+- Text-level: <strong>, <em>, <abbr>
